@@ -16,7 +16,7 @@ Models were evaluated using ROC-AUC and precision–recall tradeoffs.
 Because fraud detection prioritizes recall, thresholds were tuned to achieve ~80% recall.
 
 | Model | ROC-AUC | Recall | Threshold | Precision |
-|-------|---------|------------------------|-----------|
+|:---|:---|:---|:---|:---|
 | Logistic Regression | 0.9721 | 0.81 | 1.0000 | 0.8316 |
 | Random Forest | 0.9529 | 0.81 | 0.4000 | 0.9518 |
 | XGBoost | 0.9755 | 0.81 | 0.9380 | 0.7745 |
